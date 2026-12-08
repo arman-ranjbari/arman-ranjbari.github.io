@@ -1,317 +1,333 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic portfolio of Arman Ranjbari — environmental data analysis, remote sensing, climate data and scientific computing.">
-  <meta name="theme-color" content="#102b3f">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic portfolio of Arman Ranjbari — environmental engineering, climate data, remote sensing and geospatial analysis.">
+  <meta name="author" content="Arman Ranjbari">
   <title>Arman Ranjbari | Academic Portfolio</title>
   <style>
     :root {
-      --navy: #102b3f;
-      --navy-2: #193d54;
-      --teal: #167f79;
-      --teal-soft: #e7f3f1;
-      --ink: #203342;
-      --muted: #627382;
-      --line: #e2e9ed;
+      --navy: #183247;
+      --navy-2: #24475d;
+      --teal: #258a83;
+      --teal-light: #dff1ed;
+      --ink: #263744;
+      --muted: #647582;
+      --line: #e3e9ec;
       --paper: #ffffff;
-      --wash: #f5f8fa;
-      --gold: #c69b48;
-      --shadow: 0 16px 42px rgba(16, 43, 63, .08);
-      --radius: 18px;
-      --max: 1120px;
+      --canvas: #f5f8f9;
+      --gold: #c9a24a;
+      --shadow: 0 12px 34px rgba(24, 50, 71, .08);
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 28px; }
     body {
       margin: 0;
-      background: var(--wash);
       color: var(--ink);
+      background: var(--canvas);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--teal); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .skip { position: absolute; left: -9999px; top: 0; }
-    .skip:focus { left: 1rem; top: 1rem; z-index: 20; background: white; padding: .7rem 1rem; border-radius: 8px; }
-    .topbar {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(255,255,255,.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(226,233,237,.9);
+    a { color: inherit; }
+    .layout { min-height: 100vh; }
+    .sidebar {
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: 278px;
+      padding: 38px 26px 28px;
+      color: #eef5f7;
+      background: linear-gradient(165deg, var(--navy), #102838 80%);
+      display: flex;
+      flex-direction: column;
+      z-index: 20;
     }
-    .nav {
-      max-width: var(--max); margin: auto; padding: .85rem 1.3rem;
-      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    .identity { padding: 0 10px 26px; border-bottom: 1px solid rgba(255,255,255,.14); }
+    .monogram {
+      display: grid; place-items: center;
+      width: 54px; height: 54px; margin-bottom: 17px;
+      border: 1px solid rgba(255,255,255,.28); border-radius: 16px;
+      color: #fff; background: rgba(255,255,255,.08);
+      font-size: 19px; font-weight: 700; letter-spacing: .04em;
     }
-    .brand { display: flex; align-items: center; gap: .7rem; color: var(--navy); font-weight: 750; letter-spacing: -.02em; white-space: nowrap; }
-    .brand-mark { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; color: white; background: var(--navy); font-size: .83rem; letter-spacing: .04em; }
-    .nav-links { display: flex; align-items: center; gap: 1.15rem; flex-wrap: wrap; justify-content: flex-end; }
-    .nav-links a { color: #536574; font-size: .88rem; font-weight: 600; }
-    .nav-links a:hover { color: var(--teal); text-decoration: none; }
-    .wrap { max-width: var(--max); margin: auto; padding: 2rem 1.3rem 4rem; }
+    .identity h1 { margin: 0; color: #fff; font-size: 22px; line-height: 1.2; letter-spacing: -.035em; }
+    .identity p { margin: 9px 0 0; color: #b9d1d6; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+    .nav-label { margin: 28px 10px 12px; color: #8faab6; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    nav { display: grid; gap: 5px; }
+    nav a {
+      display: flex; align-items: center; gap: 13px;
+      padding: 11px 12px; border-radius: 10px;
+      color: #d3e1e5; text-decoration: none; font-size: 14px; font-weight: 500;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    nav a:hover, nav a.active { color: #fff; background: rgba(91, 185, 171, .16); transform: translateX(2px); }
+    nav a.active { box-shadow: inset 3px 0 0 #75c9bd; }
+    .nav-icon { width: 18px; text-align: center; color: #83c8bf; font-size: 14px; }
+    .side-bottom { margin-top: auto; padding: 18px 10px 0; border-top: 1px solid rgba(255,255,255,.14); }
+    .side-bottom p { margin: 0 0 8px; color: #a9c1c9; font-size: 12px; }
+    .side-bottom a { color: #dff3ef; font-size: 12px; text-decoration: none; overflow-wrap: anywhere; }
+    .main { margin-left: 278px; padding: 54px clamp(24px, 6vw, 88px) 60px; }
+    .content { width: min(940px, 100%); margin: 0 auto; }
     .hero {
-      position: relative; overflow: hidden; border-radius: 26px;
-      background: linear-gradient(120deg, var(--navy) 0%, #17445a 68%, #176f70 100%);
-      color: white; padding: clamp(2.1rem, 6vw, 4.5rem);
-      box-shadow: var(--shadow);
+      position: relative; overflow: hidden;
+      padding: clamp(30px, 5vw, 55px);
+      border: 1px solid var(--line); border-radius: 22px;
+      background: var(--paper); box-shadow: var(--shadow);
     }
-    .hero:after { content: ""; position: absolute; width: 360px; height: 360px; right: -100px; top: -150px; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; box-shadow: 0 0 0 42px rgba(255,255,255,.035), 0 0 0 88px rgba(255,255,255,.025); }
-    .hero-inner { position: relative; z-index: 1; max-width: 760px; }
-    .eyebrow { color: #a9ddd5; text-transform: uppercase; letter-spacing: .16em; font-weight: 750; font-size: .73rem; }
-    h1 { font-size: clamp(2.5rem, 6.5vw, 4.6rem); line-height: 1.05; letter-spacing: -.055em; margin: .8rem 0 1rem; }
-    .hero-title { color: #d7eee9; font-size: clamp(1.05rem, 2.4vw, 1.35rem); font-weight: 600; margin: 0 0 1rem; }
-    .hero-copy { color: rgba(255,255,255,.82); font-size: 1rem; max-width: 700px; margin: 0; }
-    .hero-actions { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.7rem; }
-    .button { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; padding: .72rem 1.1rem; font-size: .9rem; font-weight: 700; transition: transform .18s ease, background .18s ease; }
-    .button:hover { transform: translateY(-2px); text-decoration: none; }
-    .button-light { color: var(--navy); background: white; }
-    .button-outline { color: white; border: 1px solid rgba(255,255,255,.42); }
-    .quick-facts { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
-    .chip { display: inline-flex; align-items: center; border: 1px solid #dfe9ed; border-radius: 999px; padding: .3rem .7rem; color: #466070; background: #fff; font-size: .78rem; font-weight: 650; }
-    .hero .chip { color: #e2f2ef; border-color: rgba(255,255,255,.22); background: rgba(255,255,255,.09); }
-    .section { margin-top: 2rem; }
-    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin: 0 0 1rem; }
-    .section-kicker { color: var(--teal); text-transform: uppercase; letter-spacing: .14em; font-size: .7rem; font-weight: 800; }
-    h2 { color: var(--navy); letter-spacing: -.035em; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.2; margin: .25rem 0 0; }
-    .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 8px 26px rgba(16,43,63,.035); }
-    .about { padding: 1.6rem 1.7rem; }
-    .about p { color: #425665; margin: 0; max-width: 920px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
-    .project { padding: 1.4rem; display: flex; flex-direction: column; min-height: 100%; }
-    .project-top { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: .8rem; }
-    .project-num { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; color: var(--teal); background: var(--teal-soft); font-weight: 800; font-size: .85rem; }
-    .project-type { color: var(--muted); font-size: .75rem; font-weight: 700; }
-    h3 { margin: 0 0 .45rem; color: var(--navy); font-size: 1.08rem; line-height: 1.35; letter-spacing: -.02em; }
-    .meta { color: var(--muted); font-size: .83rem; font-weight: 600; margin-bottom: .65rem; }
-    .project p, .timeline p { color: #4a5d6b; font-size: .92rem; margin: 0; }
-    .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; }
-    .tags .chip { background: #f7fafb; font-size: .72rem; }
-    .timeline { padding: 1.45rem 1.55rem; }
-    .timeline-item { position: relative; padding: 0 0 1.3rem 1.25rem; border-left: 2px solid #dce9e8; }
-    .timeline-item:last-child { padding-bottom: 0; border-left-color: transparent; }
-    .timeline-item:before { content: ""; position: absolute; left: -6px; top: .22rem; width: 10px; height: 10px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 4px var(--teal-soft); }
-    .timeline-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-    .date { color: var(--teal); font-weight: 750; font-size: .8rem; white-space: nowrap; }
-    .timeline .meta { margin-bottom: .35rem; }
-    .edu-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .85rem; }
-    .edu { padding: 1.15rem; }
-    .edu .date { display: block; margin-bottom: .45rem; }
-    .edu p { color: var(--muted); font-size: .85rem; margin: .3rem 0 0; }
-    .training-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
-    .training { padding: 1.3rem 1.4rem; }
-    .training ul { padding-left: 1.15rem; margin: .55rem 0 0; color: #4a5d6b; font-size: .89rem; }
-    .training li { margin: .35rem 0; }
-    .skills { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .85rem; }
-    .skill { padding: 1.15rem; }
-    .skill p { color: var(--muted); font-size: .87rem; margin: .45rem 0 0; }
-    .report { padding: 1.3rem 1.45rem; }
-    .report + .report { margin-top: .75rem; }
-    .report p { color: var(--muted); font-size: .88rem; margin: .35rem 0 0; }
-    .contact { padding: 1.7rem; display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; }
-    .contact p { color: var(--muted); margin: .4rem 0 0; }
-    .contact-links { display: flex; gap: .7rem; flex-wrap: wrap; }
-    .contact-links a { font-weight: 700; font-size: .9rem; }
-    footer { text-align: center; color: #788895; font-size: .78rem; padding: 2rem 1rem 0; }
-    @media (max-width: 760px) {
-      .nav { align-items: flex-start; flex-direction: column; }
-      .nav-links { justify-content: flex-start; gap: .8rem; }
-      .grid-2, .training-grid { grid-template-columns: 1fr; }
-      .edu-grid, .skills { grid-template-columns: 1fr; }
-      .wrap { padding: 1rem .85rem 3rem; }
-      .hero { border-radius: 20px; }
-      .section-head { align-items: flex-start; flex-direction: column; }
+    .hero:after {
+      content: ""; position: absolute; width: 260px; height: 260px; right: -100px; top: -110px;
+      border: 1px solid #d5e9e5; border-radius: 50%; box-shadow: 0 0 0 28px #f3f9f7, 0 0 0 56px #f8fbfa;
+      pointer-events: none;
     }
-    @media print {
-      .topbar { position: static; }
-      .hero, .card { box-shadow: none; }
-      body { background: white; }
-      .wrap { padding-top: 1rem; }
+    .eyebrow { position: relative; z-index: 1; color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .hero h2 { position: relative; z-index: 1; margin: 13px 0 10px; max-width: 700px; color: var(--navy); font-size: clamp(32px, 5vw, 49px); line-height: 1.09; letter-spacing: -.045em; }
+    .hero .role { position: relative; z-index: 1; max-width: 650px; margin: 0; color: #506573; font-size: clamp(16px, 2vw, 19px); }
+    .hero .intro { position: relative; z-index: 1; max-width: 690px; margin: 22px 0 0; color: var(--muted); font-size: 15px; }
+    .hero-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 11px; margin-top: 26px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 43px; padding: 0 17px; border-radius: 9px; font-size: 13px; font-weight: 650; text-decoration: none; transition: .2s ease; }
+    .button.primary { color: #fff; background: var(--teal); }
+    .button.primary:hover { background: #1d716c; transform: translateY(-1px); }
+    .button.secondary { color: var(--navy); border: 1px solid var(--line); background: #fff; }
+    .button.secondary:hover { border-color: #9accc4; background: #f6fbf9; }
+    section { margin-top: 58px; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 20px; }
+    .section-heading .kicker { margin: 0 0 4px; color: var(--teal); font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .section-heading h2 { margin: 0; color: var(--navy); font-size: 26px; line-height: 1.25; letter-spacing: -.025em; }
+    .section-heading .rule { width: 70px; height: 3px; margin-bottom: 7px; border-radius: 3px; background: var(--gold); }
+    .section-card { padding: 25px 27px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: 0 5px 20px rgba(24,50,71,.035); }
+    .section-card p { margin: 0; color: #536572; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+    .item-card { padding: 21px 22px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); transition: transform .2s ease, box-shadow .2s ease; }
+    .item-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+    .item-card .meta { margin: 0 0 8px; color: var(--teal); font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .item-card h3 { margin: 0 0 8px; color: var(--navy); font-size: 17px; line-height: 1.35; }
+    .item-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .timeline { display: grid; gap: 0; }
+    .timeline-item { position: relative; display: grid; grid-template-columns: 132px 1fr; gap: 20px; padding: 0 0 25px; }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-date { padding-top: 3px; color: var(--teal); font-size: 12px; font-weight: 750; }
+    .timeline-content { position: relative; padding-left: 22px; border-left: 1px solid #d9e7e7; }
+    .timeline-content:before { content: ""; position: absolute; left: -5px; top: 6px; width: 9px; height: 9px; border: 2px solid #fff; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 1px #a5d1ca; }
+    .timeline-content h3 { margin: 0 0 4px; color: var(--navy); font-size: 16px; }
+    .timeline-content .place { margin: 0 0 7px; color: #71818b; font-size: 12px; font-weight: 600; }
+    .timeline-content p { margin: 0; color: var(--muted); font-size: 13px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .tag { padding: 6px 10px; border: 1px solid #d8e9e6; border-radius: 999px; color: #276c68; background: #f3faf8; font-size: 11px; font-weight: 650; }
+    .training-group + .training-group { margin-top: 19px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .training-group h3 { margin: 0 0 9px; color: var(--navy); font-size: 15px; }
+    .training-group ul { margin: 0; padding-left: 19px; color: var(--muted); font-size: 13px; }
+    .training-group li + li { margin-top: 5px; }
+    .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    .contact-link { display: block; padding: 17px 19px; border: 1px solid var(--line); border-radius: 12px; color: var(--navy); background: #fff; text-decoration: none; }
+    .contact-link span { display: block; margin-bottom: 4px; color: var(--teal); font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .contact-link strong { font-size: 13px; overflow-wrap: anywhere; }
+    footer { margin-top: 60px; padding-top: 19px; border-top: 1px solid var(--line); color: #82909a; font-size: 11px; text-align: center; }
+    .mobile-top { display: none; }
+    @media (max-width: 900px) {
+      .sidebar { width: 240px; padding-inline: 19px; }
+      .main { margin-left: 240px; padding-inline: 25px; }
+    }
+    @media (max-width: 700px) {
+      .sidebar { position: relative; width: 100%; padding: 20px 20px 15px; }
+      .identity { display: flex; align-items: center; gap: 14px; padding: 0 0 16px; }
+      .monogram { flex: 0 0 46px; width: 46px; height: 46px; margin: 0; border-radius: 13px; }
+      .identity h1 { font-size: 19px; }
+      .identity p { margin-top: 4px; font-size: 10px; }
+      .nav-label, .side-bottom { display: none; }
+      nav { display: flex; gap: 5px; overflow-x: auto; padding-top: 13px; scrollbar-width: thin; }
+      nav a { flex: 0 0 auto; padding: 8px 10px; font-size: 12px; }
+      nav a.active { box-shadow: inset 0 -2px 0 #75c9bd; }
+      .nav-icon { display: none; }
+      .main { margin-left: 0; padding: 22px 17px 38px; }
+      .hero { border-radius: 17px; }
+      section { margin-top: 43px; }
+      .grid, .contact-grid { grid-template-columns: 1fr; }
+      .timeline-item { grid-template-columns: 1fr; gap: 5px; }
+      .timeline-date { padding-left: 22px; }
+      .section-card { padding: 21px; }
     }
   </style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#home"><span class="brand-mark">AR</span><span>Arman Ranjbari</span></a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#training">Training</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="wrap">
-    <section class="hero" id="home">
-      <div class="hero-inner">
-        <div class="eyebrow">Academic portfolio · Environmental and geospatial sciences</div>
-        <h1>Arman Ranjbari</h1>
-        <p class="hero-title">Environmental Engineer · Climate & Geospatial Data Analysis</p>
-        <p class="hero-copy">I work with environmental, climate and satellite-derived datasets, combining scientific Python, statistical modelling, remote sensing and spatial analysis to support research on environmental systems.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#projects">Explore my work</a>
-          <a class="button button-outline" href="mailto:arman.ranjbari12@gmail.com">Contact me</a>
-        </div>
-        <div class="quick-facts" aria-label="Areas of focus">
-          <span class="chip">Python & scientific computing</span>
-          <span class="chip">Climate data</span>
-          <span class="chip">Remote sensing</span>
-          <span class="chip">Geospatial analysis</span>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="identity">
+        <div class="monogram">AR</div>
+        <div>
+          <h1>Arman Ranjbari</h1>
+          <p>Academic Portfolio</p>
         </div>
       </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="section-head"><div><div class="section-kicker">Introduction</div><h2>About</h2></div></div>
-      <div class="card about">
-        <p>I hold a Master's degree in Environmental Hazards and Risks Management from Université Côte d’Azur and have a background in water engineering. My research experience includes satellite-derived soil-moisture evaluation at CNRS and the development of an automated Python workflow for climate-data downscaling at Mines Paris–PSL (ISIGE). My interests include climate and geophysical data processing, satellite remote sensing, environmental modelling and reproducible scientific workflows. I also bring more than seven years of professional experience in coordinating water-resource development projects.</p>
+      <div class="nav-label">Navigation</div>
+      <nav aria-label="Main navigation">
+        <a class="active" href="#about"><span class="nav-icon">⌂</span>About</a>
+        <a href="#education"><span class="nav-icon">▤</span>Education</a>
+        <a href="#projects"><span class="nav-icon">▧</span>Academic Projects</a>
+        <a href="#training"><span class="nav-icon">✧</span>Additional Training</a>
+        <a href="#experience"><span class="nav-icon">▣</span>Work Experience</a>
+        <a href="#contact"><span class="nav-icon">✉</span>Contact</a>
+      </nav>
+      <div class="side-bottom">
+        <p>Open to research and engineering opportunities</p>
+        <a href="mailto:arman.ranjbari12@gmail.com">arman.ranjbari12@gmail.com</a>
       </div>
-    </section>
+    </aside>
 
-    <section class="section" id="projects">
-      <div class="section-head"><div><div class="section-kicker">Selected work</div><h2>Research projects</h2></div></div>
-      <div class="grid-2">
-        <article class="card project">
-          <div class="project-top"><span class="project-num">01</span><span class="project-type">Research internship · 2025</span></div>
-          <h3>Statistical Downscaling of Climate Data</h3>
-          <div class="meta">ISIGE – Mines Paris–PSL · Fontainebleau, France</div>
-          <p>Developed an automated Python workflow to downscale historical climate data and future projections. The work included data collection, cleaning and harmonisation, literature-based predictor selection, multiple linear regression, spatial processing and validation against Météo-France observations. A user guide was prepared to explain the workflow and its use.</p>
-          <div class="tags"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">GDAL</span><span class="chip">Rasterio</span><span class="chip">Climate data</span></div>
-        </article>
-        <article class="card project">
-          <div class="project-top"><span class="project-num">02</span><span class="project-type">Research internship · 2024</span></div>
-          <h3>Satellite-Derived Soil Moisture Evaluation</h3>
-          <div class="meta">UMR ESPACE – CNRS · Nice, France</div>
-          <p>Evaluated a 1 km satellite-derived soil-moisture product against more than twenty years of daily in-situ observations in southern France. The analysis examined product performance across seasons and soil-texture classes. An LSTM model was also developed using TensorFlow/Keras to estimate daily soil moisture from in-situ observations.</p>
-          <div class="tags"><span class="chip">Satellite data</span><span class="chip">Python</span><span class="chip">TensorFlow</span><span class="chip">LSTM</span><span class="chip">Geophysical time series</span></div>
-        </article>
-        <article class="card project">
-          <div class="project-top"><span class="project-num">03</span><span class="project-type">Academic project</span></div>
-          <h3>Forest Fire Risk Assessment</h3>
-          <div class="meta">Saint-Raphaël, Southern France</div>
-          <p>Produced a GIS-based forest-fire risk map using terrain, land-cover, tree-cover density and SAFRAN meteorological variables. Applied Grey Relational Analysis (GRA) to assess risk factors and classify the study area into five risk levels.</p>
-          <div class="tags"><span class="chip">ArcGIS Pro</span><span class="chip">Remote sensing</span><span class="chip">SAFRAN</span><span class="chip">Spatial analysis</span></div>
-        </article>
-        <article class="card project">
-          <div class="project-top"><span class="project-num">04</span><span class="project-type">Professional experience · 2016–2023</span></div>
-          <h3>Water-Resource Development Projects</h3>
-          <div class="meta">Sirwan Rood Sazeh Inc. · Kurdistan, Iran</div>
-          <p>Managed and coordinated water-resource development projects, mainly for the agricultural sector, including water-transfer systems, pressurised irrigation networks and pumping stations. Responsibilities included technical supervision, field coordination and project implementation.</p>
-          <div class="tags"><span class="chip">Water resources</span><span class="chip">Hydrology</span><span class="chip">Project coordination</span></div>
-        </article>
+    <main class="main">
+      <div class="content">
+        <section id="about" style="margin-top:0">
+          <div class="hero">
+            <div class="eyebrow">Environmental Engineering · Research · Data</div>
+            <h2>Arman Ranjbari</h2>
+            <p class="role">Environmental Engineer | Climate &amp; Geospatial Data Analysis</p>
+            <p class="intro">Welcome to my academic portfolio. I am interested in environmental data analysis, climate research, remote sensing and the use of scientific computing to understand environmental processes.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">Explore academic projects</a>
+              <a class="button secondary" href="mailto:arman.ranjbari12@gmail.com">Get in touch</a>
+            </div>
+          </div>
+          <div style="margin-top:20px" class="section-card">
+            <p>I hold a Master's degree in Environmental Hazards and Risks Management from Université Côte d’Azur. My academic and research experience has involved satellite observations, climate datasets, Python-based processing workflows, statistical modelling and GIS. This website brings together selected projects, education, training and professional experience.</p>
+            <div class="tag-list">
+              <span class="tag">Python &amp; Scientific Computing</span>
+              <span class="tag">Climate Data</span>
+              <span class="tag">Remote Sensing</span>
+              <span class="tag">GIS &amp; Spatial Analysis</span>
+              <span class="tag">Hydrology</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="education">
+          <div class="section-heading"><div><p class="kicker">Academic background</p><h2>Education</h2></div><div class="rule"></div></div>
+          <div class="section-card timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">2023 – 2025</div>
+              <div class="timeline-content">
+                <h3>Master's – Environmental Hazards and Risks Management</h3>
+                <p class="place">Université Côte d’Azur · Nice, France</p>
+                <p>Relevant subjects included environmental risks, climate change, numerical methods, remote sensing, GIS, forest-fire risk and environmental modelling. Mathematics and Modelling: 18/20.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2011 – 2014</div>
+              <div class="timeline-content">
+                <h3>Master's – Water Engineering, Hydraulic Structures</h3>
+                <p class="place">University of Tehran · Iran</p>
+                <p>Relevant coursework: Numerical Analysis, Computational Methods in Water Sciences, Physical and Hydraulic Modelling.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2007 – 2011</div>
+              <div class="timeline-content">
+                <h3>Bachelor's – Agricultural Engineering, Water Engineering</h3>
+                <p class="place">University of Kurdistan · Iran</p>
+                <p>Relevant coursework included Meteorology and Climatology, Surface Hydrology, Hydrogeology, Irrigation and Drainage.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects">
+          <div class="section-heading"><div><p class="kicker">Selected academic work</p><h2>Academic Projects</h2></div><div class="rule"></div></div>
+          <div class="grid">
+            <article class="item-card">
+              <p class="meta">Climate data · Python · Statistical modelling</p>
+              <h3>High-Resolution Climate Data Downscaling</h3>
+              <p>Statistical downscaling of historical climate data and future projections, with spatial data preparation, predictor selection, multiple linear regression and validation against Météo-France observations. Developed during the ISIGE research internship.</p>
+            </article>
+            <article class="item-card">
+              <p class="meta">Satellite data · Soil moisture · Deep learning</p>
+              <h3>Satellite-Derived Soil Moisture Evaluation</h3>
+              <p>Evaluation of a satellite-derived soil-moisture product against long-term in-situ observations, alongside an LSTM model developed with TensorFlow. Research internship at UMR ESPACE, CNRS.</p>
+            </article>
+            <article class="item-card">
+              <p class="meta">Remote sensing · GIS · Environmental risk</p>
+              <h3>Forest Fire Risk Assessment – Saint-Raphaël</h3>
+              <p>Academic mapping project using terrain, land-cover, tree-cover and meteorological variables, with a multi-criteria approach based on Grey Relational Analysis (GRA).</p>
+            </article>
+          </div>
+          <div class="section-card" style="margin-top:15px">
+            <p><strong style="color:var(--navy)">Project presentations:</strong> Detailed descriptions, study-area maps, workflow diagrams, figures and results will be added to each project page as they are prepared.</p>
+          </div>
+        </section>
+
+        <section id="training">
+          <div class="section-heading"><div><p class="kicker">Professional development</p><h2>Additional Training</h2></div><div class="rule"></div></div>
+          <div class="section-card">
+            <div class="training-group" style="margin-top:0;padding-top:0;border-top:0">
+              <h3>Machine Learning for Weather and Climate · ECMWF</h3>
+              <ul>
+                <li>MLWC MOOC 1: Introduction to Machine Learning in Weather and Climate.</li>
+                <li>MLWC MOOC 2: Concepts of Machine Learning in Weather and Climate, including Bayesian neural networks and uncertainty quantification.</li>
+                <li>MLWC MOOC 3: Applications of Machine Learning in Weather and Climate.</li>
+                <li>Machine Learning for Earth Systems Modelling – Course 2: Architectures, Data, and Prediction.</li>
+              </ul>
+            </div>
+            <div class="training-group">
+              <h3>Atmospheric Physics and Data Assimilation · ECMWF</h3>
+              <ul>
+                <li>Cloud and Precipitation Parametrization 1: Overview and Warm-Phase Microphysics.</li>
+                <li>Cloud and Precipitation Parametrization 2: Ice and Mixed-Phase Microphysics.</li>
+                <li>An Introduction to Data Assimilation.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience">
+          <div class="section-heading"><div><p class="kicker">Professional and research background</p><h2>Work Experience</h2></div><div class="rule"></div></div>
+          <div class="section-card timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">Mar – Sep 2025</div>
+              <div class="timeline-content">
+                <h3>Research Intern · ISIGE, Mines Paris–PSL</h3>
+                <p class="place">Fontainebleau, France</p>
+                <p>Developed an automated Python workflow for climate-data downscaling. Prepared and harmonised spatial datasets, selected predictors, implemented multiple linear regression, validated results against Météo-France observations and wrote a user guide for the workflow.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Apr – Jul 2024</div>
+              <div class="timeline-content">
+                <h3>Research Intern · UMR ESPACE, CNRS</h3>
+                <p class="place">Nice, France</p>
+                <p>Evaluated satellite-derived soil-moisture data against more than twenty years of daily in-situ observations and developed an LSTM model using TensorFlow/Keras.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2016 – 2023</div>
+              <div class="timeline-content">
+                <h3>General Manager and Project Engineer · Sirwan Rood Sazeh Inc.</h3>
+                <p class="place">Kurdistan, Iran</p>
+                <p>Managed and coordinated water-resource development projects, including water-transfer systems, pressurised irrigation networks and pumping stations, with technical supervision and field coordination.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact">
+          <div class="section-heading"><div><p class="kicker">Connect</p><h2>Contact</h2></div><div class="rule"></div></div>
+          <div class="contact-grid">
+            <a class="contact-link" href="mailto:arman.ranjbari12@gmail.com"><span>Email</span><strong>arman.ranjbari12@gmail.com</strong></a>
+            <a class="contact-link" href="https://www.linkedin.com/in/arman-ranjbari/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>linkedin.com/in/arman-ranjbari</strong></a>
+          </div>
+        </section>
+        <footer>© <span id="year"></span> Arman Ranjbari · Academic Portfolio</footer>
       </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="section-head"><div><div class="section-kicker">Research and professional background</div><h2>Experience</h2></div></div>
-      <div class="card timeline">
-        <div class="timeline-item">
-          <div class="timeline-head"><h3>Research Intern · ISIGE, Mines Paris–PSL</h3><span class="date">Mar–Sep 2025</span></div>
-          <div class="meta">Fontainebleau, France</div>
-          <p>Automated climate-data downscaling workflow in Python; predictor selection, spatial data processing, multiple linear regression, validation against Météo-France observations and user-guide writing.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-head"><h3>Research Intern · UMR ESPACE, CNRS</h3><span class="date">Apr–Jul 2024</span></div>
-          <div class="meta">Nice, France</div>
-          <p>Satellite soil-moisture product evaluation against long-term in-situ observations and development of an LSTM model using TensorFlow/Keras.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-head"><h3>General Manager & Project Engineer · Sirwan Rood Sazeh Inc.</h3><span class="date">2016–2023</span></div>
-          <div class="meta">Kurdistan, Iran</div>
-          <p>Managed and coordinated water-resource development projects, including water-transfer systems, irrigation networks and pumping stations.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="education">
-      <div class="section-head"><div><div class="section-kicker">Academic background</div><h2>Education</h2></div></div>
-      <div class="edu-grid">
-        <article class="card edu">
-          <span class="date">2023–2025</span>
-          <h3>Master's · Environmental Hazards and Risks Management</h3>
-          <div class="meta">Université Côte d’Azur · Nice, France</div>
-          <p>Relevant areas: numerical methods, statistics, remote sensing, climate change, environmental risks and modelling. Mathematics and Modelling: 18/20.</p>
-        </article>
-        <article class="card edu">
-          <span class="date">2011–2014</span>
-          <h3>Master's · Water Engineering, Hydraulic Structures</h3>
-          <div class="meta">University of Tehran · Iran</div>
-          <p>Relevant coursework: numerical analysis, computational methods in water sciences, physical and hydraulic modelling.</p>
-        </article>
-        <article class="card edu">
-          <span class="date">2007–2011</span>
-          <h3>Bachelor's · Agricultural Engineering, Water Engineering</h3>
-          <div class="meta">University of Kurdistan · Iran</div>
-          <p>Relevant coursework: meteorology and climatology, hydrology, hydrogeology, irrigation and drainage.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="training">
-      <div class="section-head"><div><div class="section-kicker">Continuing education</div><h2>Selected training</h2></div></div>
-      <div class="training-grid">
-        <article class="card training">
-          <h3>Machine Learning for Weather and Climate</h3>
-          <div class="meta">European Centre for Medium-Range Weather Forecasts (ECMWF)</div>
-          <ul>
-            <li>MLWC MOOC 1: Introduction to Machine Learning in Weather and Climate.</li>
-            <li>MLWC MOOC 2: Concepts of Machine Learning in Weather and Climate.</li>
-            <li>MLWC MOOC 3: Applications of Machine Learning in Weather and Climate.</li>
-            <li>Machine Learning for Earth Systems Modelling – Course 2: Architectures, Data, and Prediction.</li>
-          </ul>
-        </article>
-        <article class="card training">
-          <h3>Atmospheric Physics and Data Assimilation</h3>
-          <div class="meta">European Centre for Medium-Range Weather Forecasts (ECMWF)</div>
-          <ul>
-            <li>Cloud and Precipitation Parametrization 1: Overview and Warm-Phase Microphysics.</li>
-            <li>Cloud and Precipitation Parametrization 2: Ice and Mixed-Phase Microphysics.</li>
-            <li>An Introduction to Data Assimilation.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="section-head"><div><div class="section-kicker">Methods and tools</div><h2>Technical skills</h2></div></div>
-      <div class="skills">
-        <article class="card skill"><h3>Programming & scientific computing</h3><p>Python, R, Linux, NumPy, pandas, SciPy, scikit-learn, TensorFlow/Keras.</p></article>
-        <article class="card skill"><h3>Geospatial & scientific data</h3><p>GDAL, NetCDF, xarray, GeoPandas, Rasterio, PostgreSQL, PostGIS, spatial and raster analysis.</p></article>
-        <article class="card skill"><h3>Remote sensing & GIS</h3><p>QGIS, ArcGIS Pro, Google Earth Engine, Sentinel-2, Landsat, CloudCompare, LiDAR point-cloud processing; academic exposure to SAR.</p></article>
-      </div>
-    </section>
-
-    <section class="section" id="publications">
-      <div class="section-head"><div><div class="section-kicker">Research outputs</div><h2>Reports & manuscripts</h2></div></div>
-      <article class="card report">
-        <h3>First Contribution of a Statistical Climate Downscaling Approach Applied to the Seine Basin</h3>
-        <div class="meta">Garbolino, E., Ranjbari, A. & Oosterbaan, J. (2025) · PIREN-Seine, Phase 9</div>
-        <p>Scientific report contribution on statistical climate-data downscaling applied to the Seine Basin.</p>
-      </article>
-      <article class="card report">
-        <h3>High-Resolution Climate Data Downscaling Using Multiple Linear Regression</h3>
-        <div class="meta">Manuscript in preparation</div>
-        <p>Draft research manuscript based on climate-data downscaling using multiple linear regression.</p>
-      </article>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="card contact">
-        <div><div class="section-kicker">Get in touch</div><h2>Contact</h2><p>For research opportunities and professional enquiries.</p></div>
-        <div class="contact-links">
-          <a href="mailto:arman.ranjbari12@gmail.com">Email</a>
-          <a href="https://www.linkedin.com/in/arman-ranjbari/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        </div>
-      </div>
-    </section>
-    <footer>© <span id="year">2026</span> Arman Ranjbari · Academic portfolio hosted with GitHub Pages</footer>
-  </main>
+    </main>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const links = [...document.querySelectorAll('nav a')];
+    const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    sections.forEach(section => observer.observe(section));
+  </script>
 </body>
 </html>
