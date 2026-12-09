@@ -163,6 +163,22 @@
       list-style: none;
       cursor: pointer;
     }
+    .project-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 9px; }
+    .project-year {
+      display: inline-flex;
+      align-items: center;
+      min-height: 25px;
+      padding: 3px 9px;
+      border: 1px solid #e6edf0;
+      border-radius: 999px;
+      color: #647582;
+      background: #f7f9fa;
+      font-size: 10px;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    .course-line { margin: 0; color: var(--muted); font-size: 13px; }
+    .course-line strong { color: var(--navy); }
     .project-accordion summary::-webkit-details-marker { display: none; }
     .project-accordion summary:focus-visible { outline: 3px solid rgba(37,138,131,.28); outline-offset: -3px; }
     .project-meta { display: block; margin-bottom: 5px; color: var(--teal); font-size: 9.5px; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }
@@ -239,6 +255,7 @@
       .contact-grid, .skills-grid { grid-template-columns: 1fr; }
       .page-header { margin-bottom: 17px; }
       .project-accordion summary { grid-template-columns: 1fr; gap: 13px; padding: 17px; }
+      .project-actions { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
       .expand-control { justify-self: start; }
       .project-body { padding-inline: 17px; }
     }
@@ -369,51 +386,88 @@
         </div>
       </section>
 
-      <!-- ACADEMIC PROJECTS: university coursework projects -->
+      <!-- ACADEMIC PROJECTS: titles, course names and years only -->
       <section class="page" id="academic" aria-labelledby="academic-title" hidden>
         <div class="page-header"><div><p class="kicker">University coursework</p><h2 id="academic-title">Academic Projects</h2></div><div class="rule"></div></div>
-        <p class="page-lead">Selected projects completed as part of my Master's studies. Each project can be expanded to read about its context, data and methods.</p>
         <div class="project-list">
           <details class="project-accordion">
             <summary>
-              <span><span class="project-meta">Environmental risk · GIS · Remote sensing</span><span class="project-title">Forest Fire Risk Assessment – Saint-Raphaël, France</span><span class="project-subtitle">Master's project · Université Côte d’Azur</span></span>
-              <span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span>
+              <span class="project-title">Examining Land Use/Cover Change Dynamics and Their Impact on Soil Erosion: A Case Study of the Giscle Catchment (1950–2020)</span>
+              <span class="project-actions"><span class="project-year">2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner">
-              <h4>Context</h4>
-              <p>Academic assessment and mapping of forest-fire risk in Saint-Raphaël, in southern France.</p>
-              <h4>Data and methods</h4>
-              <p>Integrated an IGN 5 m digital elevation model, CORINE Land Cover 2018, tree-cover density and SAFRAN meteorological variables (summer temperature, wind and relative humidity). Applied Grey Relational Analysis (GRA) to assess the contributing factors and classify the territory into five risk levels.</p>
-              <h4>Tools</h4>
-              <div class="tag-list"><span class="tag">ArcGIS Pro</span><span class="tag">IGN DEM</span><span class="tag">CORINE Land Cover</span><span class="tag">Tree-cover density</span><span class="tag">SAFRAN</span><span class="tag">GRA</span></div>
-            </div></div>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Agricultural Risks and LUCC</p></div></div>
           </details>
 
           <details class="project-accordion">
             <summary>
-              <span><span class="project-meta">Remote sensing · Image classification · Machine learning</span><span class="project-title">Satellite Image Classification Using Random Forest</span><span class="project-subtitle">Remote sensing coursework · Master's studies</span></span>
-              <span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span>
+              <span class="project-title">Modeling and Simulation of Urban Land Use Dynamics in the Giscle Catchment Using a Cellular Automata Model in GAMA</span>
+              <span class="project-actions"><span class="project-year">2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner">
-              <h4>Context</h4>
-              <p>Coursework project applying supervised classification to satellite imagery as part of remote-sensing studies.</p>
-              <h4>Methods and tools</h4>
-              <p>Applied a Random Forest classification approach to satellite imagery and worked with remote-sensing data and GIS tools. Further details, including the study area, imagery and classification results, can be added when the project materials are available.</p>
-              <div class="tag-list"><span class="tag">Random Forest</span><span class="tag">Satellite imagery</span><span class="tag">Remote sensing</span><span class="tag">GIS</span></div>
-            </div></div>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Land Use / Cover Change Modeling (LUCC)</p></div></div>
           </details>
 
           <details class="project-accordion">
             <summary>
-              <span><span class="project-meta">LiDAR · 3D point clouds · Terrain analysis</span><span class="project-title">LiDAR Point-Cloud Processing and Terrain Models</span><span class="project-subtitle">Geospatial and remote-sensing practical work</span></span>
-              <span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span>
+              <span class="project-title">Detection of the 2019 Karenia brevis Harmful Algal Bloom (HAB) Event in Tampa Bay, Gulf of Mexico, Using Remote Sensing Data</span>
+              <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner">
-              <h4>Work undertaken</h4>
-              <p>Processed LAS/LAZ LiDAR point-cloud data in CloudCompare and generated digital elevation and digital surface models.</p>
-              <h4>Tools and data</h4>
-              <div class="tag-list"><span class="tag">CloudCompare</span><span class="tag">LiDAR</span><span class="tag">LAS / LAZ</span><span class="tag">DEM / DSM</span></div>
-            </div></div>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Ecological Issues</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">Forest Fire Risk Assessment in Saint-Raphaël, South of France</span>
+              <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Forest Fire</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">Impact of a Forest Fire on Runoff Dynamics in a Catchment Draining to Marignane City, South of France</span>
+              <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Forest Fire</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">Return Rainfall in Hérault: 100- and 200-Year Return Periods</span>
+              <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Flooding</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">Two Decades of Change: Remote Sensing Analysis of Lake Urmia's Water Surface Variability</span>
+              <span class="project-actions"><span class="project-year">2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Remote Sensing</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">Assessing the Impact of Urbanization on Flood Risk in the Brague Catchment (1990–2014)</span>
+              <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Flooding</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">GIS-Based Analysis of Riverbed Topographic Evolution and Sediment Mobility in the Durance River During the June 2010 Flood</span>
+              <span class="project-actions"><span class="project-year">2023</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> GIS</p></div></div>
+          </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span class="project-title">Practical Work in Remote Sensing: Satellite Image Classification and LiDAR Point-Cloud Processing</span>
+              <span class="project-actions"><span class="project-year">Year not specified</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Remote Sensing</p></div></div>
           </details>
         </div>
       </section>
