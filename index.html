@@ -167,14 +167,14 @@
     .project-year {
       display: inline-flex;
       align-items: center;
-      min-height: 25px;
-      padding: 3px 9px;
-      border: 1px solid #e6edf0;
+      min-height: 35px;
+      padding: 5px 13px;
+      border: 1px solid #a9d2ca;
       border-radius: 999px;
-      color: #647582;
-      background: #f7f9fa;
-      font-size: 10px;
-      font-weight: 750;
+      color: #175f5a;
+      background: #eef8f6;
+      font-size: 13px;
+      font-weight: 850;
       white-space: nowrap;
     }
     .course-line { margin: 0; color: var(--muted); font-size: 13px; }
@@ -213,6 +213,15 @@
     .project-body p { margin: 0; color: var(--muted); font-size: 13px; }
     .project-body .tag-list { margin-top: 12px; }
     .project-note { margin-top: 15px !important; padding: 11px 13px; border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; background: #fbfaf6; font-size: 12px !important; }
+    .project-supervisor { margin: 0 0 13px; color: var(--muted); font-size: 13px; }
+    .project-supervisor strong { color: var(--navy); }
+    .abstract-text { max-width: 860px; line-height: 1.75; }
+    .figure-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 14px; }
+    .project-figure { min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
+    .project-figure a { display: block; background: #f7f9fa; }
+    .project-figure img { display: block; width: 100%; height: 220px; object-fit: contain; background: #f7f9fa; }
+    .project-figure figcaption { padding: 10px 12px 12px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .project-figure figcaption strong { display: block; margin-bottom: 3px; color: var(--navy); font-size: 11px; }
 
     /* Training / skills / contact */
     .training-group + .training-group { margin-top: 21px; padding-top: 18px; border-top: 1px solid var(--line); }
@@ -256,6 +265,7 @@
       .page-header { margin-bottom: 17px; }
       .project-accordion summary { grid-template-columns: 1fr; gap: 13px; padding: 17px; }
       .project-actions { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
+      .project-year { min-height: 34px; padding: 5px 12px; font-size: 12px; }
       .expand-control { justify-self: start; }
       .project-body { padding-inline: 17px; }
     }
@@ -348,39 +358,72 @@
         </div>
       </section>
 
-      <!-- RESEARCH PROJECTS: research internships only -->
+      <!-- RESEARCH PROJECTS: research internships -->
       <section class="page" id="research" aria-labelledby="research-title" hidden>
         <div class="page-header"><div><p class="kicker">Research internships</p><h2 id="research-title">Research Projects</h2></div><div class="rule"></div></div>
-        <p class="page-lead">Research work carried out during my internships. Select a project to explore its context, methods, data and tools.</p>
+        <p class="page-lead">Research projects completed during my internships at CNRS and Mines Paris-PSL. Each project includes its abstract and selected figures.</p>
         <div class="project-list">
           <details class="project-accordion">
             <summary>
-              <span><span class="project-meta">Climate data · Python · Statistical modelling</span><span class="project-title">High-Resolution Climate Data Downscaling</span><span class="project-subtitle">ISIGE – Mines Paris-PSL · 2025 · Fontainebleau, France</span></span>
-              <span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span>
+              <span>
+                <span class="project-meta">Satellite soil moisture · In-situ observations · LSTM</span>
+                <span class="project-title">Evaluation of a 1-km Resolution Surface Soil Moisture Dataset and Modeling SSM Using the LSTM Algorithm in Machine Learning on In Situ Data in Southern France</span>
+                <span class="project-subtitle">Research Internship — UMR ESPACE, CNRS · Nice, France</span>
+              </span>
+              <span class="project-actions"><span class="project-year">Apr. – Jul. 2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
             <div class="project-body"><div class="project-body-inner">
-              <h4>Context</h4>
-              <p>Development of a statistical downscaling workflow for historical climate data and future projections, with the aim of producing climate information at finer spatial resolution.</p>
-              <h4>Methods and work</h4>
-              <p>Developed an automated Python workflow covering data collection, preparation, cleaning and harmonisation, literature-based predictor selection, multiple linear regression and validation against Météo-France in-situ observations. The processing stages were integrated into a single workflow.</p>
-              <h4>Tools and libraries</h4>
-              <div class="tag-list"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">pandas</span><span class="tag">GeoPandas</span><span class="tag">Rasterio</span><span class="tag">GDAL</span><span class="tag">SciPy</span><span class="tag">scikit-learn</span></div>
-              <p class="project-note">I also prepared a user guide explaining how to use the workflow.</p>
+              <p class="project-supervisor"><strong>Supervisor:</strong> Prof. Dennis FOX</p>
+              <h4>Abstract</h4>
+              <p class="abstract-text">Soil moisture plays a critical role in the Earth's hydrological cycle, influencing processes across the hydrosphere, biosphere, and atmosphere. Understanding its spatial and temporal variability is essential for effective hydrological, agricultural, and climatological research. This study evaluates the accuracy of a 1-km resolution SSM dataset downscaled from ESA-CCI against in situ measurements across stations in southern France. The dataset's performance metrics, including correlation coefficients and unbiased Root Mean Square Error (ubRMSE), reveal moderate correlations (mean R = 0.617) and varying ubRMSE values (mean 0.089 m³/m³), highlighting both strengths and areas for improvement.</p>
+              <p class="abstract-text" style="margin-top:11px">Subsequently, the study employs the Long Short-Term Memory (LSTM) algorithm to model daily SSM at a 5 cm depth using meteorological variables, NDVI, DEM, and soil texture data. The LSTM models, particularly scenario-1, demonstrate robust predictive capabilities with high correlation coefficients (up to 0.865) and low ubRMSE values across different seasons. Seasonal analysis further underscores the models' effectiveness in capturing temporal variations in SSM. This research not only enhances our understanding of soil moisture dynamics in a region prone to environmental hazards but also underscores the potential of LSTM models in improving local climate adaptation strategies and global environmental management practices.</p>
+              <h4>Figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+                  <a href="M1_F1.png" target="_blank" rel="noopener"><img src="M1_F1.png" alt="Locations of the SMOSMANIA and AQUI stations in southern France" loading="lazy"></a>
+                  <figcaption><strong>Figure M1_F1</strong>Map showing the locations of stations for the SMOSMANIA and AQUI networks in southern France.</figcaption>
+                </figure>
+                <figure class="project-figure">
+                  <a href="M1_F2.png" target="_blank" rel="noopener"><img src="M1_F2.png" alt="Timeline of daily in-situ surface soil-moisture data at 5 cm depth for ML2X probes at each station" loading="lazy"></a>
+                  <figcaption><strong>Figure M1_F2</strong>Timeline of in situ daily SSM data at 5 cm depth for ML2X probe for each station.</figcaption>
+                </figure>
+                <figure class="project-figure">
+                  <a href="M1_F4.png" target="_blank" rel="noopener"><img src="M1_F4.png" alt="Time series of Zheng's daily soil-moisture dataset and in-situ soil moisture at Lahas station" loading="lazy"></a>
+                  <figcaption><strong>Figure M1_F4</strong>Timeseries of daily Zheng's dataset of SSM with in situ SSM for Lahas station during the duration of available data.</figcaption>
+                </figure>
+              </div>
             </div></div>
           </details>
 
           <details class="project-accordion">
             <summary>
-              <span><span class="project-meta">Satellite data · Soil moisture · Deep learning</span><span class="project-title">Satellite-Derived Soil Moisture Evaluation and LSTM Modelling</span><span class="project-subtitle">UMR ESPACE, CNRS · 2024 · Nice, France</span></span>
-              <span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span>
+              <span>
+                <span class="project-meta">Climate data · Python workflow · Multiple linear regression</span>
+                <span class="project-title">Modeling and Automation of Climate Data Downscaling Using Multiple Linear Regression</span>
+                <span class="project-subtitle">Research Internship — ISIGE, Mines Paris-PSL · Fontainebleau, France</span>
+              </span>
+              <span class="project-actions"><span class="project-year">Mar. – Sep. 2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
             <div class="project-body"><div class="project-body-inner">
-              <h4>Context</h4>
-              <p>Evaluation of a satellite-derived soil-moisture product at 1 km resolution against in-situ observations in southern France.</p>
-              <h4>Methods and work</h4>
-              <p>Prepared and analysed more than twenty years of daily observations, compared satellite estimates with ground measurements, and examined differences across seasons and soil-texture classes. Developed an LSTM model to estimate daily soil moisture from in-situ observations.</p>
-              <h4>Tools and libraries</h4>
-              <div class="tag-list"><span class="tag">Python</span><span class="tag">GDAL</span><span class="tag">NumPy</span><span class="tag">scikit-learn</span><span class="tag">TensorFlow / Keras</span></div>
+              <p class="project-supervisor"><strong>Supervisor:</strong> Dr. Emmanuel GARBOLINO</p>
+              <h4>Abstract</h4>
+              <p class="abstract-text">Reliable climate data at high spatial resolution are essential for ecological and climate impact assessments, yet global climate models and many gridded products remain too coarse to capture fine-scale variability. To address this, we developed an automated Python-based workflow that downscales 1 km WorldClim climate data to 30 m resolution using multiple linear regression (MLR) with static geographic predictors including elevation, slope, aspect, latitude, longitude, and distance to water bodies. The workflow was tested across eight French departments representing diverse topographies and climates, for monthly precipitation, minimum temperature (Tmin), and maximum temperature (Tmax) over historical (1970–2000) and projected SSP585 periods (2041–2060, 2081–2100).</p>
+              <p class="abstract-text" style="margin-top:11px">Temperature variables were well reproduced across all regions, with mean correlations of 0.96 (Tmax) and 0.97 (Tmin), RMSE values of 0.26 °C (Tmax) and 0.22 °C (Tmin), and MAE of 0.20 °C and 0.17 °C, respectively. Precipitation performance was more variable, with R ranging from 0.78 in alpine Haute-Savoie to 0.97 in coastal Hérault, and RMSE spanning 2.17–13.12 mm depending on terrain. Future projections showed consistent performance, with Tmax R = 0.94–0.97 and Tmin R = 0.95–0.97, while precipitation remained less reliable in mountainous and transitional-season contexts (R = 0.82–0.92; RMSE ≈ 3.8–4.1 mm).</p>
+              <h4>Figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+                  <a href="M2_F1.png" target="_blank" rel="noopener"><img src="M2_F1.png" alt="Locations of the study departments selected across France" loading="lazy"></a>
+                  <figcaption><strong>Figure M2_F1</strong>Location of the study departments selected across France.</figcaption>
+                </figure>
+                <figure class="project-figure">
+                  <a href="M2_F2.png" target="_blank" rel="noopener"><img src="M2_F2.png" alt="Predictor rasters at 30 m resolution for Isère department" loading="lazy"></a>
+                  <figcaption><strong>Figure M2_F2</strong>Predictor rasters at 30 m resolution for the department of Isère (38).</figcaption>
+                </figure>
+                <figure class="project-figure">
+                  <a href="M2_F3.png" target="_blank" rel="noopener"><img src="M2_F3.png" alt="Downscaled historical climate data for January in Isère at 30 m resolution" loading="lazy"></a>
+                  <figcaption><strong>Figure M2_F3</strong>Downscaled Historical Climate Data for January in Isère (38) at 30 m Resolution.</figcaption>
+                </figure>
+              </div>
             </div></div>
           </details>
         </div>
