@@ -216,12 +216,13 @@
     .project-supervisor { margin: 0 0 13px; color: var(--muted); font-size: 13px; }
     .project-supervisor strong { color: var(--navy); }
     .abstract-text { max-width: 860px; line-height: 1.75; }
-    .figure-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 14px; }
-    .project-figure { min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
-    .project-figure a { display: block; background: #f7f9fa; }
-    .project-figure img { display: block; width: 100%; height: 220px; object-fit: contain; background: #f7f9fa; }
-    .project-figure figcaption { padding: 10px 12px 12px; color: var(--muted); font-size: 12px; line-height: 1.5; }
-    .project-figure figcaption strong { display: block; margin-bottom: 3px; color: var(--navy); font-size: 11px; }
+    /* Figures are stacked vertically so each map or plot is large and readable. */
+    .figure-grid { display: flex; flex-direction: column; align-items: stretch; gap: 24px; margin-top: 18px; }
+    .project-figure { width: 100%; max-width: 880px; min-width: 0; margin: 0 auto; overflow: hidden; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
+    .project-figure a { display: flex; justify-content: center; align-items: center; width: 100%; padding: 12px; background: #f7f9fa; }
+    .project-figure img { display: block; width: 100%; max-width: 100%; height: auto; object-fit: contain; background: #f7f9fa; }
+    .project-figure figcaption { padding: 12px 15px 14px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .project-figure figcaption strong { display: block; margin-bottom: 4px; color: var(--navy); font-size: 12px; }
 
     /* Training / skills / contact */
     .training-group + .training-group { margin-top: 21px; padding-top: 18px; border-top: 1px solid var(--line); }
@@ -381,15 +382,15 @@
               <div class="figure-grid">
                 <figure class="project-figure">
                   <a href="M1_F1.png" target="_blank" rel="noopener"><img src="M1_F1.png" alt="Locations of the SMOSMANIA and AQUI stations in southern France" loading="lazy"></a>
-                  <figcaption><strong>Figure 1:</strong>Map showing the locations of stations for the SMOSMANIA and AQUI networks in southern France.</figcaption>
+                  <figcaption><strong>Figure 1</strong>Map showing the locations of stations for the SMOSMANIA and AQUI networks in southern France.</figcaption>
                 </figure>
                 <figure class="project-figure">
                   <a href="M1_F2.png" target="_blank" rel="noopener"><img src="M1_F2.png" alt="Timeline of daily in-situ surface soil-moisture data at 5 cm depth for ML2X probes at each station" loading="lazy"></a>
-                  <figcaption><strong>Figure 2:</strong>Timeline of in situ daily SSM data at 5 cm depth for ML2X probe for each station.</figcaption>
+                  <figcaption><strong>Figure 2</strong>Timeline of daily in-situ surface soil-moisture measurements at 5 cm depth from ML2X probes for each station.</figcaption>
                 </figure>
                 <figure class="project-figure">
                   <a href="M1_F4.png" target="_blank" rel="noopener"><img src="M1_F4.png" alt="Time series of Zheng's daily soil-moisture dataset and in-situ soil moisture at Lahas station" loading="lazy"></a>
-                  <figcaption><strong>Figure 3:</strong>Timeseries of daily Zheng's dataset of SSM with in situ SSM for Lahas station during the duration of available data.</figcaption>
+                  <figcaption><strong>Figure 3</strong>Time series comparing Zheng's daily soil-moisture dataset with in-situ measurements at Lahas station over the available observation period.</figcaption>
                 </figure>
               </div>
             </div></div>
@@ -413,15 +414,15 @@
               <div class="figure-grid">
                 <figure class="project-figure">
                   <a href="M2_F1.png" target="_blank" rel="noopener"><img src="M2_F1.png" alt="Locations of the study departments selected across France" loading="lazy"></a>
-                  <figcaption><strong>Figure 1:</strong>Location of the study departments selected across France.</figcaption>
+                  <figcaption><strong>Figure 1</strong>Location of the study departments selected across France.</figcaption>
                 </figure>
                 <figure class="project-figure">
                   <a href="M2_F2.png" target="_blank" rel="noopener"><img src="M2_F2.png" alt="Predictor rasters at 30 m resolution for Isère department" loading="lazy"></a>
-                  <figcaption><strong>Figure 2:</strong>Predictor rasters at 30 m resolution for the department of Isère (38).</figcaption>
+                  <figcaption><strong>Figure 2</strong>Predictor rasters at 30 m resolution for the department of Isère (38).</figcaption>
                 </figure>
                 <figure class="project-figure">
                   <a href="M2_F3.png" target="_blank" rel="noopener"><img src="M2_F3.png" alt="Downscaled historical climate data for January in Isère at 30 m resolution" loading="lazy"></a>
-                  <figcaption><strong>Figure 3:</strong>Downscaled Historical Climate Data for January in Isère (38) at 30 m Resolution.</figcaption>
+                  <figcaption><strong>Figure 3</strong>Downscaled historical climate data for January in Isère (38) at 30 m resolution.</figcaption>
                 </figure>
               </div>
             </div></div>
