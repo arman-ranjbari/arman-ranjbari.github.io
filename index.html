@@ -224,6 +224,19 @@
     .project-figure figcaption { padding: 12px 15px 14px; color: var(--muted); font-size: 13px; line-height: 1.6; }
     .project-figure figcaption strong { display: block; margin-bottom: 4px; color: var(--navy); font-size: 12px; }
 
+    /* Publications */
+    .publication-list { display: grid; gap: 14px; }
+    .publication-card { padding: 21px 24px; }
+    .publication-type { display: inline-block; margin-bottom: 8px; color: var(--teal); font-size: 10px; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    .publication-card h3 { margin: 0 0 5px; color: var(--navy); font-size: 15px; }
+    .publication-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .publication-card p + p { margin-top: 6px; }
+    .publication-source { color: #536572 !important; }
+    .publication-link { margin-top: 11px !important; font-size: 12px !important; }
+    .publication-link a { color: var(--teal-dark); font-weight: 750; text-decoration: none; }
+    .publication-link a:hover { text-decoration: underline; }
+    .doi-note { margin-left: 8px; color: var(--muted); font-size: 11px; }
+
     /* Training / skills / contact */
     .training-group + .training-group { margin-top: 21px; padding-top: 18px; border-top: 1px solid var(--line); }
     .training-group h3 { margin: 0 0 9px; color: var(--navy); font-size: 15px; }
@@ -292,6 +305,7 @@
       <button type="button" data-page="research"><span class="nav-icon" aria-hidden="true">◈</span>Research Projects</button>
       <button type="button" data-page="academic"><span class="nav-icon" aria-hidden="true">▧</span>Academic Projects</button>
       <button type="button" data-page="professional"><span class="nav-icon" aria-hidden="true">▣</span>Professional Experience</button>
+      <button type="button" data-page="publications"><span class="nav-icon" aria-hidden="true">▤</span>Publications</button>
       <button type="button" data-page="training"><span class="nav-icon" aria-hidden="true">✧</span>Additional Training</button>
       <button type="button" data-page="contact"><span class="nav-icon" aria-hidden="true">✉</span>Contact</button>
     </nav>
@@ -427,6 +441,20 @@
               </div>
             </div></div>
           </details>
+
+          <details class="project-accordion">
+            <summary>
+              <span>
+                <span class="project-meta">Geotechnical engineering · Experimental research</span>
+                <span class="project-title">Experimental Study of the Influence of Polypropylene Fibre Length on the Compressive and Tensile Strength of Cement-Stabilised Clay Soil</span>
+                <span class="project-subtitle">Research Internship — University of Tehran · Iran</span>
+              </span>
+              <span class="project-actions"><span class="project-year">Feb. 2013 – Feb. 2014</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
+            </summary>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="project-supervisor"><strong>Supervisor:</strong> Prof. A. R. Estabragh</p>
+            </div></div>
+          </details>
         </div>
       </section>
 
@@ -535,10 +563,46 @@
                 <li>Pressurised irrigation networks.</li>
                 <li>Pumping stations.</li>
               </ul>
-              <h4>Field activities</h4>
-              <p>More than seven years of field work in agricultural settings, including flow and pressure measurements, pump-operation checks and water sampling from wells.</p>
             </div></div>
           </details>
+        </div>
+      </section>
+
+      <!-- PUBLICATIONS AND CONFERENCE PRESENTATIONS -->
+      <section class="page" id="publications" aria-labelledby="publications-title" hidden>
+        <div class="page-header"><div><p class="kicker">Scientific contributions</p><h2 id="publications-title">Publications</h2></div><div class="rule"></div></div>
+        <div class="publication-list">
+          <article class="card publication-card">
+            <span class="publication-type">Scientific report · 2025</span>
+            <h3>Garbolino, E., Ranjbari, A. &amp; Oosterbaan, J. (2025).</h3>
+            <p><em>Première contribution d’une approche statistique de désagrégation climatique appliquée au bassin de la Seine.</em></p>
+            <p class="publication-source">Rapport scientifique, programme PIREN-Seine, phase 9.</p>
+            <p class="publication-link"><a href="https://www.piren-seine.fr/thematique/trajectoires-du-bassin" target="_blank" rel="noopener">PIREN-Seine · Rapports d’activité 2025</a> <span class="doi-note">No DOI identified.</span></p>
+          </article>
+
+          <article class="card publication-card">
+            <span class="publication-type">Manuscript in preparation · 2026</span>
+            <h3>Garbolino, E. &amp; Ranjbari, A. (2026).</h3>
+            <p><em>High-Resolution Climate Data Downscaling Using Multiple Linear Regression: A Methodology for Species Distribution Modeling Applications.</em></p>
+            <p class="publication-source">Manuscript in preparation.</p>
+            <p class="doi-note">No DOI assigned; manuscript in preparation.</p>
+          </article>
+
+          <article class="card publication-card">
+            <span class="publication-type">Peer-reviewed journal article · 2017</span>
+            <h3>Estabragh, A. R., Ranjbari, A. &amp; Javadi, A. A. (2017).</h3>
+            <p><em>Properties of Clay Soil and Soil Cement Reinforced with Polypropylene Fibers.</em></p>
+            <p class="publication-source">ACI Materials Journal, 114(2), 195–205.</p>
+            <p class="publication-link"><a href="https://doi.org/10.14359/51689469" target="_blank" rel="noopener">https://doi.org/10.14359/51689469</a></p>
+          </article>
+
+          <article class="card publication-card">
+            <span class="publication-type">Conference paper · Oral presentation · 2013</span>
+            <h3>Ranjbari, A. &amp; Estabragh, A. R. (2013).</h3>
+            <p><em>Investigation of Mechanical Properties of Soil and Soil-Cement Reinforced Randomly with Synthetic Fibers.</em></p>
+            <p class="publication-source">The 1st Iranian Conference on Geotechnical Engineering, Ardabil, Iran, October 2013. Oral presentation (in Persian).</p>
+            <p class="publication-link"><a href="https://www.researchgate.net/publication/356980247_Investigation_of_mechanical_properties_of_soil_and_soil-cement_reinforced_randomly_with_synthetic_fibers" target="_blank" rel="noopener">Online record</a> <span class="doi-note">No DOI identified.</span></p>
+          </article>
         </div>
       </section>
 
