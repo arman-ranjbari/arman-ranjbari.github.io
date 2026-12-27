@@ -458,88 +458,370 @@
         </div>
       </section>
 
-      <!-- ACADEMIC PROJECTS: titles, course names and years only -->
+      <!-- ACADEMIC PROJECTS: detailed project summaries and source figures -->
       <section class="page" id="academic" aria-labelledby="academic-title" hidden>
         <div class="page-header"><div><p class="kicker">University coursework</p><h2 id="academic-title">Academic Projects</h2></div><div class="rule"></div></div>
+        <p class="page-lead">Nine individual academic projects completed as part of my university coursework. Each project can be expanded to explore its objective, data, methodology, tools, documented findings and selected figures.</p>
         <div class="project-list">
+
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Examining Land Use/Cover Change Dynamics and Their Impact on Soil Erosion: A Case Study of the Giscle Catchment (1950–2020)</span>
+              <span>
+                <span class="project-meta">Land-cover change · Soil erosion · RUSLE</span>
+                <span class="project-title">Examining Land Use/Cover Change Dynamics and Their Impact on Soil Erosion: A Case Study of the Giscle Catchment (1950–2020)</span>
+                <span class="project-subtitle">Course: Agricultural &amp; LUCC Modeling · Giscle Catchment, Var, southeastern France (approx. 235 km²)</span>
+              </span>
               <span class="project-actions"><span class="project-year">2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Agricultural Risks and LUCC</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Agricultural &amp; LUCC Modeling</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Analyse land-use/land-cover transitions between 1950, 1982 and 2020 in the Giscle catchment and assess how these changes relate to spatial and temporal soil-erosion patterns.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">Land-cover maps for 1950, 1982 and 2020; a 25 m DEM; road and stream-network layers; watershed mask; a supplied soil-erodibility (K) layer; and daily rainfall records from Cogolin and Grimaud for 1966–2022 (mean annual rainfall reported as 947 mm).</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">Urban and suburban classes were merged into a “Built area” class. TerrSet 2020 was used for land-cover area calculations, cross-tabulation and Land Change Modeler (LCM) gain/loss/persistence analysis. Soil loss was estimated with RUSLE (R, K, LS, C and P factors) for 1950, 1982 and 2020; erosion maps were grouped into low, moderate and high classes.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">TerrSet 2020; Land Change Modeler (LCM); RUSLE; GIS/spatial analysis.</p>
+              <h4>Key results</h4>
+              <ul><li>The land-cover table reports vineyard area declining from 2,425.3 ha (1950) to 1,609.3 ha (2020), while built-up area grows from 32.1 ha to 804.9 ha and grassland from 789.3 ha to 1,182.4 ha.</li><li>Total soil loss is reported as 37,190.98 t in 1950 and 27,986.78 t in 2020 (about a 25% decrease).</li><li>Mean erosion rate moves in the opposite direction: 14.72 to 16.71 t/ha/year; the median rises from 13.15 to 14.76 t/ha/year. The report therefore shows lower total soil loss but higher mean and median erosion rates.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">LUCC; land-cover transitions; RUSLE; soil erosion; TerrSet; Mediterranean catchment.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> Data-quality note: the report contains differing absolute vineyard-area figures in its land-cover table and erosion discussion. Prefer the table values or report the rounded trend only. Do not describe every erosion metric as decreasing: total loss falls, while mean and median rates rise.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/01-soil-erosion-rusle-results.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/01-soil-erosion-rusle-results.jpg" alt="Soil-erosion outputs: K/P-factor maps and temporal summaries of mean/median rates and total soil loss (report, p. 12).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Soil-erosion outputs: K/P-factor maps and temporal summaries of mean/median rates and total soil loss (report, p. 12).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> RANJBARI.docx (April 2024); result charts and maps, pp. 8–13.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Modeling and Simulation of Urban Land Use Dynamics in the Giscle Catchment Using a Cellular Automata Model in GAMA</span>
+              <span>
+                <span class="project-meta">Urban growth · Cellular Automata · GAMA</span>
+                <span class="project-title">Modeling and Simulation of Urban Land Use Dynamics in the Giscle Catchment (Using Cellular Automata Model in GAMA)</span>
+                <span class="project-subtitle">Course: LUCC Modeling · Giscle Catchment, southeastern France, near the Gulf of Saint-Tropez (23,579 ha in the presentation)</span>
+              </span>
               <span class="project-actions"><span class="project-year">2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Land Use / Cover Change Modeling (LUCC)</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> LUCC Modeling</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Use the 1982 land-use map as a starting point to simulate the urban area in 2020, compare the simulated and observed 2020 maps, examine population–urban-area relationships, and produce future urban-growth scenarios for 2050 and 2100.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">Land-use maps for 1982 and 2020, road network and DEM supplied for the catchment; population figures for 1982 and 2020 from INSEE; future population estimates referenced to CityFacts.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">TerrSet was used to derive a seven-class raster based on land cover, slope thresholds and road-network proximity. Urban growth was simulated with a Cellular Automata model in GAMA using an eight-cell neighbourhood. The stated transition rules favour agricultural-to-urban conversion, proximity to existing urban areas and roads, and slopes below 30%; forest-to-urban conversion was constrained. ArcGIS Pro was also used for spatial preparation/analysis.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">GAMA; TerrSet; ArcGIS Pro; Cellular Automata; raster reclassification; population-based scenario modelling.</p>
+              <h4>Key results</h4>
+              <ul><li>The presentation reports a 2020 simulated urban area of 808 ha, compared with 254 ha in 1982.</li><li>It reports 53% correspondence between simulated urban locations and actual data for the 1982–2020 comparison; the slide deck does not define the calculation of this percentage.</li><li>Scenario table: 957 ha for 2050 (estimated population 16,800); 1,025 ha for 2100 (population 18,000); and 1,595 ha in a worst-case 2100 scenario (population 28,000).</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Urban growth; LUCC; cellular automata; GAMA; scenario modelling; population and land-use dynamics.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> The 2050/2100 values are model scenarios, not observed outcomes. The 53% figure is reported by the presentation, but its precise validation metric is not documented. Population estimates and the density coefficient (1.6) are scenario inputs.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/02-urban-growth-2020-validation.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/02-urban-growth-2020-validation.jpg" alt="Comparison of the simulated and observed 2020 urban maps (presentation, slide 15).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Comparison of the simulated and observed 2020 urban maps (presentation, slide 15).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/02-urban-growth-future-scenarios.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/02-urban-growth-future-scenarios.jpg" alt="Comparison of the 1982 baseline, 2020 simulation and 2100 scenarios (presentation, slide 19).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Comparison of the 1982 baseline, 2020 simulation and 2100 scenarios (presentation, slide 19).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> LUCC_Presentation.pptx (March 2024); methods slides 5, 8–12; validation and scenarios slides 15, 19, 21–23.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Detection of the 2019 Karenia brevis Harmful Algal Bloom (HAB) Event in Tampa Bay, Gulf of Mexico, Using Remote Sensing Data</span>
+              <span>
+                <span class="project-meta">Harmful algal blooms · MODIS-Aqua · Chl-a</span>
+                <span class="project-title">Detection of the 2019 Karenia brevis Harmful Algal Bloom (HAB) Event in Tampa Bay, Gulf of Mexico, Using Remote Sensing Data</span>
+                <span class="project-subtitle">Course: Ecological Issues · Tampa Bay, west coast of Florida, Gulf of Mexico</span>
+              </span>
               <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Ecological Issues</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Ecological Issues</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Investigate the spatial and temporal evolution of the 2019 harmful algal bloom (HAB) using satellite-derived chlorophyll-a (Chl-a) and sea-surface temperature (SST) before, during and after the documented event.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">HAEDAT records the event from 30 September to 7 December 2019, with reported Karenia brevis concentrations up to 77,295,560 cells/L. MODIS-Aqua Chl-a and SST products were acquired through NASA Giovanni at 4 km spatial resolution and 8-day temporal aggregation.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">The event was identified from HAEDAT. Chl-a was treated as a proxy for phytoplankton biomass and SST as an environmental indicator. The three-period raster datasets were reclassified, mapped and summarized in ArcGIS Pro to compare mean values and spatial patterns.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">MODIS-Aqua; NASA Giovanni; HAEDAT; ArcGIS Pro; raster reclassification; spatial statistics.</p>
+              <h4>Key results</h4>
+              <ul><li>Mean Chl-a: 7.65 mg/m³ before the event, 14.17 mg/m³ during it, and 6.57 mg/m³ after it.</li><li>Mean SST: 30.98°C before, 23.22°C during and 20.77°C after the event.</li><li>The report describes the bloom as more pronounced in central and southern Tampa Bay.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Harmful algal bloom; Karenia brevis; MODIS-Aqua; chlorophyll-a; sea-surface temperature; coastal remote sensing.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> Interpretation boundary: Chl-a and SST are indirect indicators, not species-specific satellite identification of K. brevis. HAEDAT provides the event identification and reported cell concentration; the satellite analysis characterizes associated environmental patterns. The before/during/after SST means also reflect seasonal cooling.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/03-hab-chlorophyll-a-before-during-after.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/03-hab-chlorophyll-a-before-during-after.jpg" alt="Spatial distribution of chlorophyll-a before, during and after the HAB (report, p. 5).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Spatial distribution of chlorophyll-a before, during and after the HAB (report, p. 5).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/03-hab-sea-surface-temperature-before-during-after.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/03-hab-sea-surface-temperature-before-during-after.jpg" alt="Spatial distribution of sea-surface temperature before, during and after the HAB (report, p. 6).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Spatial distribution of sea-surface temperature before, during and after the HAB (report, p. 6).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> M2-Risks-RANJBARI.docx (January 2025); event/data description pp. 3–4; Chl-a and SST results pp. 5–6.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Forest Fire Risk Assessment in Saint-Raphaël, South of France</span>
+              <span>
+                <span class="project-meta">Wildfire susceptibility · GIS · Spatial overlay</span>
+                <span class="project-title">Forest Fire Risk Assessment in Saint-Raphaël, South of France</span>
+                <span class="project-subtitle">Course: Forest Fire Risks · Saint-Raphaël, Var department, southeastern France (study area approx. 90 km²)</span>
+              </span>
               <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Forest Fire</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Forest Fire Risks</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Develop a GIS-based forest-fire risk assessment and map to identify and classify areas with differing levels of wildfire susceptibility in Saint-Raphaël.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">IGN DEM at 5 m for elevation, slope and aspect; 2018 CORINE Land Cover at 100 m; tree-cover-density data at 10 m; and Météo-France SAFRAN meteorological data at 8 km, including summer temperature, wind speed and relative humidity.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">Eight factors were classified and weighted: land cover, tree cover density, elevation, slope, aspect, temperature, relative humidity and wind speed. Grey Relational Analysis (GRA) was used to derive factor weights; raster layers were processed and overlaid in ArcGIS Pro. The final fire-risk index was classified into five levels from very low to very high.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">ArcGIS Pro; GIS raster overlay; Grey Relational Analysis (GRA); IGN DEM; CORINE Land Cover; SAFRAN.</p>
+              <h4>Key results</h4>
+              <ul><li>Risk-class shares reported in the study: very low 1.09%; low 21.29%; moderate 53.26%; high 18.04%; very high 6.32%.</li><li>High and very-high classes together account for 24.36% of the study area. The report also identifies the overlay with satellite imagery as useful for examining risk near settlements.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Wildfire risk; GIS; GRA; land cover; tree cover density; topography; meteorological factors; risk mapping.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> The report notes that the 8 km meteorological data are relatively coarse for local-scale mapping and may not capture microclimatic variation. Present the output as a GIS-based susceptibility/risk assessment, not as a validated fire-spread forecast.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/04-saint-raphael-forest-fire-risk-map.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/04-saint-raphael-forest-fire-risk-map.jpg" alt="Final five-class forest-fire risk map for Saint-Raphaël (report, Figure 5).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Final five-class forest-fire risk map for Saint-Raphaël (report, Figure 5).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/04-saint-raphael-risk-satellite-overlay.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/04-saint-raphael-risk-satellite-overlay.jpg" alt="Risk map overlaid on satellite imagery for spatial interpretation near settlements (report, Figure 6, p. 10).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Risk map overlaid on satellite imagery for spatial interpretation near settlements (report, Figure 6, p. 10).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> DF_RANJBARI_M2-Forest_Fire.docx (February 2025); data and method pp. 3–5; risk maps and results pp. 8–10.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Impact of a Forest Fire on Runoff Dynamics in a Catchment Draining to Marignane City, South of France</span>
+              <span>
+                <span class="project-meta">Burn-scar mapping · Runoff modelling · HEC-HMS</span>
+                <span class="project-title">Impact of a Forest Fire on Runoff Dynamics in a Catchment Draining to Marignane City, South of France</span>
+                <span class="project-subtitle">Course: Flood Risks &amp; Forest Fire Risks · Catchment draining towards Marignane, Bouches-du-Rhône, southern France; fire location listed as Rognac</span>
+              </span>
               <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Forest Fire</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Flood Risks &amp; Forest Fire Risks</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Assess how a forest fire changes vegetation cover and runoff response in a catchment draining towards Marignane by mapping the burned area and comparing pre-fire and post-fire runoff simulations.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">The presentation identifies a fire at Rognac beginning 10 August 2016 and lists an affected forest area of 2,663 ha. Project data include Sentinel-2 imagery at 10 m, an IGN DEM at 5 m, and CORINE Land Cover 2012 at 100 m. The delineated catchment is 30.1 km².</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">Burn scars were mapped using pre-/post-fire NDVI and dNDVI from Sentinel-2 red (B04) and near-infrared (B08) bands. HEC-HMS was used for runoff and peak-discharge simulations. A 100 mm rainfall event over 12 hours was assumed; pre-/post-fire Curve Numbers (CN) were calculated from land cover and used in the SCS-CN approach.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">Sentinel-2; NDVI/dNDVI; IGN DEM; CORINE Land Cover; HEC-HMS; SCS Curve Number method.</p>
+              <h4>Key results</h4>
+              <ul><li>Scar mapping delineated 17.2 km² as burned within the 30.1 km² catchment (57.1% of the catchment). The presentation separately lists 2,663 ha as the fire-affected forest area.</li><li>For the assumed soil group A and 100 mm/12 h rainfall scenario, the composite CN rose from 50.5 pre-fire to 62.6 post-fire.</li><li>Modelled peak discharge increased from 13.4 m³/s pre-fire to 32.7 m³/s post-fire (+144%, approximately 2.4 times).</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Wildfire; post-fire runoff; burned-area mapping; Sentinel-2; NDVI; HEC-HMS; SCS-CN; peak discharge.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> Scenario caveats: the presentation assumes hydrologic soil group A and a 100 mm/12 h rainfall event. These are modelling assumptions, not site-measured soil conditions or a reconstruction of a specific observed storm. The slide deck lists the fire cause as natural.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/05-marignane-postfire-ndvi-burn-scar.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/05-marignane-postfire-ndvi-burn-scar.jpg" alt="Post-fire dNDVI scar map delineating burned and unburned parts of the subbasins (presentation output).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Post-fire dNDVI scar map delineating burned and unburned parts of the subbasins (presentation output).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/05-marignane-catchment-land-cover.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/05-marignane-catchment-land-cover.jpg" alt="Catchment land-cover classification used in the runoff analysis (presentation output).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Catchment land-cover classification used in the runoff analysis (presentation output).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> Forest_fire_runoff.pptx (January 2025); study area/data slides 7–9; modelling slide 11; results slides 16–18.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Return Rainfall in Hérault: 100- and 200-Year Return Periods</span>
+              <span>
+                <span class="project-meta">Extreme rainfall · GEV · GPD · Kriging</span>
+                <span class="project-title">Return Rainfall in Hérault: 100- and 200-Year Return Periods</span>
+                <span class="project-subtitle">Course: Flood Risks · Hérault department, Occitanie, southern France; eight Météo-France stations</span>
+              </span>
               <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Flooding</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Flood Risks</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Estimate spatially varying extreme rainfall levels for 100-year and 200-year return periods in Hérault using Generalized Extreme Value (GEV) and Generalized Pareto (GPD) distributions.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">Daily Météo-France rainfall observations for 1950–2018 at eight stations: La Salvetat, Lodève, Montpellier-Aéroport, Pézenas, Roqueredonde, Sète, Saint-Maurice-Navacelles and Saint-Pons.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">Extreme-value analysis was conducted using GEV and GPD distributions. The workflow includes an i.i.d. check, distribution/shape assessment, likelihood-ratio testing where applicable, estimation of return levels for p = 1/100 and p = 1/200, and spatial interpolation with kriging.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">Météo-France station data; GEV; GPD; i.i.d. testing; likelihood-ratio test; kriging.</p>
+              <h4>Key results</h4>
+              <ul><li>For a 100-year return period, reported return-level ranges are 160.97–300.44 mm (GEV) and 151.50–288.50 mm (GPD).</li><li>For a 200-year return period, ranges are 176.69–328.26 mm (GEV) and 165.40–313.10 mm (GPD).</li><li>The study identifies the lowest return-rainfall levels at coastal Sète and the highest at the higher-elevation Saint-Maurice-Navacelles station.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Extreme rainfall; return period; GEV; GPD; frequency analysis; station data; kriging; flood risk.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> Source-attribution/date note: the supplied PDF cover lists both Arman Ranjbari and Riva Karyl Varela and is dated November 2024, while the user-provided project table labels this project as 2025. Keep this discrepancy visible; do not silently describe this source as sole-authored or change the report date. The supplied PDF cover lists November 2024 and credits both Arman Ranjbari and Riva Karyl Varela; the course–project mapping supplied for this portfolio labels the project as 2025. Both source details are retained here.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/06-herault-gev-return-rainfall-maps.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/06-herault-gev-return-rainfall-maps.jpg" alt="Spatial interpolation of 100-year and 200-year GEV return rainfall levels (PDF, p. 18).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Spatial interpolation of 100-year and 200-year GEV return rainfall levels (PDF, p. 18).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/06-herault-return-period-results.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/06-herault-return-period-results.jpg" alt="Return-level ranges summarized in the presentation conclusions (PDF, p. 38).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Return-level ranges summarized in the presentation conclusions (PDF, p. 38).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> M2RISKS_Herault-Ranjbari__Varela.pdf (cover date November 2024); data/methods pp. 3–6; GEV maps p. 18; summary/conclusions pp. 33–38.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Two Decades of Change: Remote Sensing Analysis of Lake Urmia's Water Surface Variability</span>
+              <span>
+                <span class="project-meta">Lake monitoring · Landsat · NDWI</span>
+                <span class="project-title">Two Decades of Change: Remote Sensing Analysis of Lake Urmia&#x27;s Water Surface Variability</span>
+                <span class="project-subtitle">Course: Remote Sensing · Lake Urmia, northwestern Iran</span>
+              </span>
               <span class="project-actions"><span class="project-year">2024</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Remote Sensing</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Remote Sensing</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Quantify changes in Lake Urmia’s surface-water area between 2002 and 2023 using multi-temporal Landsat imagery and the Normalized Difference Water Index (NDWI).</p>
+              <h4>Data</h4>
+              <p class="abstract-text">Cloud-free September Landsat imagery for 2002, 2007, 2013, 2018 and 2023, sourced from the USGS; sensors listed in the report include Landsat 5 TM, Landsat 7 ETM+ and Landsat 8.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">NDWI was calculated from green and near-infrared reflectance to delineate water from non-water pixels. Water masks and multi-temporal maps were generated and surface-water areas compared in ArcGIS Pro.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">Landsat 5 TM; Landsat 7 ETM+; Landsat 8; USGS imagery; NDWI; ArcGIS Pro; multi-temporal mapping.</p>
+              <h4>Key results</h4>
+              <ul><li>Extracted surface-water area: 4,284.2 km² (2002), 4,429.5 km² (2007), 1,809.6 km² (2013), 1,597.6 km² (2018) and 582.8 km² (2023).</li><li>The report shows a small increase from 2002 to 2007 followed by a strong decline through 2023.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Remote sensing; Landsat; NDWI; lake monitoring; surface-water extraction; time-series mapping; ArcGIS Pro.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> Technical verification note: the methodology describes NDWI as using green and NIR bands, but the satellite-band combinations in the report’s data table appear inconsistent with that description for some Landsat scenes. Verify the actual band assignments and processing settings before publishing sensor-band details. The report also notes that NDWI may miss shallow water and can confuse built-up surfaces with water.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/07-lake-urmia-water-area-timeseries-and-maps.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/07-lake-urmia-water-area-timeseries-and-maps.jpg" alt="Time series of extracted lake surface-water area and classified maps for 2002–2023 (report, p. 6).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Time series of extracted lake surface-water area and classified maps for 2002–2023 (report, p. 6).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/07-lake-urmia-multitemporal-overlaid-surfaces.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/07-lake-urmia-multitemporal-overlaid-surfaces.jpg" alt="Multi-temporal overlay of Lake Urmia surface-water extents (report, p. 7).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Multi-temporal overlay of Lake Urmia surface-water extents (report, p. 7).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> RS-Arman-Ranjbari.docx (January 2024); data/methods pp. 3–5; time-series results and maps pp. 6–7. The duplicate upload RS-Arman-Ranjbari(1).docx is the same report.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">Assessing the Impact of Urbanization on Flood Risk in the Brague Catchment (1990–2014)</span>
+              <span>
+                <span class="project-meta">Urbanisation · Flood modelling · HEC-HMS / HEC-RAS</span>
+                <span class="project-title">Assessing the Impact of Urbanization on Flood Risk in the Brague Catchment (1990–2014)</span>
+                <span class="project-subtitle">Course: Flood Risks · Brague Catchment, southeastern France, near Antibes and Cannes (65.5 km²)</span>
+              </span>
               <span class="project-actions"><span class="project-year">2025</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Flooding</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> Flood Risks</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Assess how urbanization between 1990 and 2014 affected runoff, peak discharge, flood extent, flood depth and building exposure in the Brague Catchment.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">1 m and 5 m DEMs; building maps for 1990 and 2014; land-cover data; and discharge/precipitation records from the Biot monitoring point used for HEC-HMS calibration and validation.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">The catchment was divided into three subbasins. HEC-HMS used SCS-CN losses, the SCS Unit Hydrograph and Muskingum routing for a 100 mm/12 h rainfall scenario. Calibration and validation used 2019 data, with CN = 69 and NSE values of 0.96 and 0.95. ArcGIS Pro was used to map imperviousness. HEC-RAS used a 1 m DEM, hydrographs from HEC-HMS and land-use-based Manning roughness to simulate 1990/2014 flooding and building exposure.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">HEC-HMS; HEC-RAS; ArcGIS Pro; SCS-CN; SCS Unit Hydrograph; Muskingum routing; Manning’s n; DEM analysis.</p>
+              <h4>Key results</h4>
+              <ul><li>Buildings increased from 8,842 to 13,792 (+55.6%); building footprint area rose from 236.9 to 357.6 ha (+51%).</li><li>For the 100 mm/12 h scenario, peak discharge rose from 132.8 m³/s (1990) to 142.3 m³/s (2014), an increase of 7.2%.</li><li>Modelled flooded area increased from 5.3 to 47.3 ha (+793%); maximum depth increased from 1.45 to 2.93 m (+102%).</li><li>Flooded building footprint increased from 0.03 ha to 1.4 ha.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">Urbanization; flood risk; HEC-HMS; HEC-RAS; imperviousness; peak discharge; flood depth; building exposure.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> The 100 mm/12 h rainfall is a modelling scenario. Calibration/validation metrics refer to 2019 data, while the land-use/flood comparison is between 1990 and 2014. Clearly distinguish simulated scenario outputs from observed historical flood measurements.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/08-brague-flood-extent-1990-2014.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/08-brague-flood-extent-1990-2014.jpg" alt="HEC-RAS flood-extent and depth comparison for 1990 and 2014 (report, Figure 5, p. 9).">
+              </a>
+              <figcaption><strong>Selected figure</strong>HEC-RAS flood-extent and depth comparison for 1990 and 2014 (report, Figure 5, p. 9).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> RANJBARI_M2-Flooding.docx (January 2025); data/methods pp. 3–6; model performance and results pp. 8–10.</p>
+            </div></div>
           </details>
-
           <details class="project-accordion">
             <summary>
-              <span class="project-title">GIS-Based Analysis of Riverbed Topographic Evolution and Sediment Mobility in the Durance River During the June 2010 Flood</span>
+              <span>
+                <span class="project-meta">River morphology · DEM differencing · RFID tracers</span>
+                <span class="project-title">GIS-Based Analysis of Riverbed Topographic Evolution and Sediment Mobility in the Durance River During the June 2010 Flood</span>
+                <span class="project-subtitle">Course: GIS · Durance River downstream of Cadarache Dam, Provence, France; sediment bars at river kilometres RK 205 and RK 206</span>
+              </span>
               <span class="project-actions"><span class="project-year">2023</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
             </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> GIS</p></div></div>
-          </details>
-
-          <details class="project-accordion">
-            <summary>
-              <span class="project-title">Practical Work in Remote Sensing: Satellite Image Classification and LiDAR Point-Cloud Processing</span>
-              <span class="project-actions"><span class="project-year">Year not specified</span><span class="expand-control"><span class="expand-label">EXPAND PROJECT</span><span class="arrow" aria-hidden="true">↓</span></span></span>
-            </summary>
-            <div class="project-body"><div class="project-body-inner"><p class="course-line"><strong>Course:</strong> Remote Sensing</p></div></div>
+            <div class="project-body"><div class="project-body-inner">
+              <p class="course-line"><strong>Course:</strong> GIS</p>
+              <h4>Objective</h4>
+              <p class="abstract-text">Quantify riverbed topographic change and sediment mobility during the June 2010 flood by combining April/August topographic surveys with RFID-tagged sediment-tracer movements.</p>
+              <h4>Data</h4>
+              <p class="abstract-text">GPS topographic surveys from April and August 2010; low-flow-channel survey; 2003 and 2014 orthophotography from CRIGE PACA; and initial/final positions of RFID transponders embedded in pebbles. Tracers were placed in April and located during the post-flood survey in August 2010.</p>
+              <h4>Methods</h4>
+              <p class="abstract-text">ArcGIS Pro was used to interpolate April and August DEMs with Natural Neighbor, clip outputs to the study mask, create a differential DEM with Raster Calculator, and estimate cut/fill volumes. Tracer datasets were joined and converted to point layers; XY-to-Line and a Pythagorean calculation using horizontal displacement and elevation difference were used to estimate direct-path tracer movement.</p>
+              <h4>Tools and techniques</h4>
+              <p class="abstract-text">ArcGIS Pro; Natural Neighbor interpolation; DEM differencing; Raster Calculator; Cut/Fill; RFID sediment tracers; XY to Line.</p>
+              <h4>Key results</h4>
+              <ul><li>The April–August differential DEM and Cut/Fill outputs identify spatial patterns of erosion and deposition along the riverbed.</li><li>RFID tracers show an overall downstream movement during the flood, but individual trajectories vary: some tracers moved farther than others.</li><li>Tracer elevation changes are interpreted alongside the terrain-change maps: higher final elevations are associated with deposition and lower elevations with erosion.</li></ul>
+              <h4>Skills demonstrated</h4>
+              <p class="abstract-text">GIS; fluvial geomorphology; riverbed mobility; DEM differencing; cut and fill; sediment transport; RFID tracers; flood response.</p>
+              <p class="project-note"><strong>Scope and interpretation note:</strong> The report describes spatial patterns and variable tracer trajectories but does not provide a single consolidated mean displacement value. Avoid inventing an aggregate transport distance or sediment volume. The original report title is “The Durance Riverbed Lateral Mobility”; the longer title above is the project title supplied in the course–project mapping.</p>
+              <h4>Selected figures</h4>
+              <div class="figure-grid">
+                <figure class="project-figure">
+              <a href="images/academic-projects/09-durance-dem-difference-cut-fill.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/09-durance-dem-difference-cut-fill.jpg" alt="Differential DEM and Cut/Fill maps comparing April and August 2010 (report, p. 12).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Differential DEM and Cut/Fill maps comparing April and August 2010 (report, p. 12).</figcaption>
+            </figure><figure class="project-figure">
+              <a href="images/academic-projects/09-durance-rfid-sediment-tracer-movements.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="images/academic-projects/09-durance-rfid-sediment-tracer-movements.jpg" alt="Spatial paths of RFID sediment tracers during the June 2010 flood (report, p. 15).">
+              </a>
+              <figcaption><strong>Selected figure</strong>Spatial paths of RFID sediment tracers during the June 2010 flood (report, p. 15).</figcaption>
+            </figure>
+              </div>
+              <p class="project-supervisor"><strong>Source:</strong> Arman.Ranjbari_Project1_Report.pdf (November 2023); data and study area pp. 2–4; DEM/Cut-Fill pp. 9–12; tracer results pp. 14–15.</p>
+            </div></div>
           </details>
         </div>
       </section>
